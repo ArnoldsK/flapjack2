@@ -1,0 +1,1 @@
+- Add a migration to remove fuel prices table, and delete old migrations

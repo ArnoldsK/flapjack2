@@ -6,14 +6,12 @@ import type { JobDefinition } from "./defineJob";
 import createWeekRecap from "./definitions/createWeekRecap";
 import endReminders from "./definitions/endReminders";
 import resetCredits from "./definitions/resetCredits";
-import resetPoeScarabsStaticData from "./definitions/resetPoeScarabsStaticData";
 import updateRsLeagueScores from "./definitions/updateRsLeagueScores";
 
 const registry: JobDefinition[] = [
   endReminders,
   createWeekRecap,
   resetCredits,
-  resetPoeScarabsStaticData,
   updateRsLeagueScores,
 ];
 
