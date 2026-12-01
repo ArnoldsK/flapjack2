@@ -23,7 +23,7 @@ dayjs.extend(isoWeek);
 dayjs.extend(utc);
 dayjs.extend(timezone);
 
-const MIN_UNIQUE_REACTORS_FOR_RECAP = 5;
+const MIN_UNIQUE_REACTORS_FOR_RECAP = 4;
 
 export default defineJob({
   id: "createWeekRecap",
