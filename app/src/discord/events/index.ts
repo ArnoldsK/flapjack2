@@ -10,7 +10,6 @@ import createPersistentThread from "./definitions/createPersistentThread";
 import handleVideoLinks from "./definitions/handleVideoLinks";
 import interactionCreate from "./definitions/interactionCreate";
 import logGuildMemberRemove from "./definitions/logGuildMemberRemove";
-import newYear2027Role from "./definitions/newYear2027Role";
 import numbersGamePlateReader from "./definitions/numbersGamePlateReader";
 import ready from "./definitions/ready";
 import unarchivePersistentThread from "./definitions/unarchivePersistentThread";
@@ -31,7 +30,6 @@ const eventList: EventDefinition<keyof ClientEvents>[] = [
   userRoleMemberUpdate as EventDefinition<keyof ClientEvents>,
   createPersistentThread as EventDefinition<keyof ClientEvents>,
   unarchivePersistentThread as EventDefinition<keyof ClientEvents>,
-  newYear2027Role as EventDefinition<keyof ClientEvents>,
   numbersGamePlateReader as EventDefinition<keyof ClientEvents>,
 ];
 
